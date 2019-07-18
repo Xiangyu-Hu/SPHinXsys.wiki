@@ -1,6 +1,6 @@
 Welcome to the SPHinXsys wiki!
 
-The idea of SPHinSxys is promote the smoothed particle hydrodynamics (SPH) method as general numerical method for complex industrial problems.
+The idea of SPHinSxys is to promote the smoothed particle hydrodynamics (SPH) method as general numerical method for complex industrial problems.
 
 SPH method is originally a Lagrangian method developed for unbound astrophysics flow or free surface flow.
 
